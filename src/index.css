@@ -113,3 +113,57 @@ code {
         border-bottom-color: inherit;
     }
 }
+/* bullets via CSS instead of hardcoded • */
+.exp-list, .ach-card p, .project-info ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+
+/* promotion timeline connector */
+.exp-roles {
+  position: relative;
+  padding-left: 24px;
+}
+
+.exp-role-item {
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.exp-role-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: 20px;
+  bottom: -10px;
+  width: 2px;
+  background: repeating-linear-gradient(to bottom, #f97316 0, #f97316 4px, transparent 4px, transparent 8px);
+}
+
+.exp-role-marker {
+  position: absolute;
+  left: -24px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #f97316;
+  border: 2px solid #fff5eb;
+}
+
+.current-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #f97316;
+  background: rgba(249, 115, 22, 0.1);
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* scroll containment so page doesn't get a scrollbar */
+.exp-card {
+  max-height: calc(100vh - 260px);
+  overflow-y: auto;
+}

@@ -34,17 +34,17 @@ const Sign = ({ children }) => (
 
 const skillIcon = (category) => {
   const icons = {
-    Frontend: <Layers size={18} />,
-    Backend: <Server size={18} />,
+    Languages: <Code2 size={18} />,
+    "Frameworks & Libraries": <Layers size={18} />,
     Databases: <Database size={18} />,
     "Big Data": <Cloud size={18} />,
-    DevOps: <Wrench size={18} />,
-    "Authentication & Security": <Shield size={18} />,
+    "Cloud & DevOps": <Server size={18} />,
+    "Architecture & Security": <Shield size={18} />,
+    "Developer Tools": <Wrench size={18} />,
   };
 
   return icons[category] || <Cpu size={18} />;
 };
-
 export const HomeScene = () => (
   <div className="scene-content home-scene">
     <div className="home-banner">
@@ -73,10 +73,9 @@ export const AboutScene = () => (
       <h2 className="section-title">A little about me</h2>
       <p className="lead-text">{R.summary}</p>
       <div className="chip-row">
-        <span className="chip"><MapPin size={14} /> {R.location}</span>
-        <span className="chip">3 years experience</span>
-        <span className="chip">Banking &amp; Big Data</span>
-        <span className="chip">Full Stack Developer</span>
+        {R.tags.map((tag) => (
+          <span className="chip" key={tag}>{tag}</span>
+        ))}
       </div>
     </Card>
   </div>
@@ -112,20 +111,37 @@ export const ExperienceScene = () => (
       <Briefcase size={18} />
       <span>Level 4 &middot; Experience</span>
     </Sign>
+
     {R.experience.map((experience) => (
-      <Card key={`${experience.company}-${experience.role}`} className="exp-card">
-        <div className="exp-head">
+      <Card key={experience.company} className="exp-card">
+        <div className="exp-company-head">
           <div>
-            <h3 className="exp-role">{experience.role}</h3>
-            <div className="exp-company">{experience.company} &middot; {experience.location}</div>
+            <h3 className="exp-company-name">{experience.company}</h3>
+            <div className="exp-company-location">{experience.location}</div>
           </div>
-          <div className="exp-duration">{experience.duration}</div>
         </div>
-        <ul className="exp-list">
-          {experience.highlights.map((highlight) => (
-            <li key={highlight}>{highlight}</li>
+
+        <div className="exp-roles">
+          {experience.roles.map((role) => (
+            <div key={`${experience.company}-${role.role}`} className="exp-role-item">
+              <div className="exp-role-marker" />
+              <div className="exp-role-content">
+                <div className="exp-head">
+                  <h3 className="exp-role">
+                    {role.role}
+                    {role.current && <span className="current-badge">Current</span>}
+                  </h3>
+                  <div className="exp-duration">{role.duration}</div>
+                </div>
+                <ul className="exp-list">
+                  {role.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           ))}
-        </ul>
+        </div>
       </Card>
     ))}
   </div>

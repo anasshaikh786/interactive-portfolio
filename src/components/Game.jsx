@@ -14,7 +14,7 @@ import {
   SkillsScene,
 } from "./Scenes";
 
-const RESUME_FILE = "/resume/Mohd-Anas-Shaikh-Resume.pdf";
+const RESUME_FILE = "/resume/Mohd_Anas_SDE_Resume.pdf";
 
 const sceneMap = {
   home: HomeScene,
@@ -87,7 +87,7 @@ const Game = () => {
           <div className="hud-badge">A</div>
           <div>
             <div className="hud-title">Anas&#39;s Sky Quest</div>
-            <div className="hud-sub">Interactive Resume &middot; 2025</div>
+            <div className="hud-sub">Interactive Resume &middot; 2026</div>
           </div>
         </div>
 
@@ -101,9 +101,6 @@ const Game = () => {
         </div>
 
         <div className="hud-actions">
-          <button className="icon-btn" onClick={() => setMuted(!muted)} aria-label="toggle sound">
-            {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
-          </button>
           <a className="icon-btn primary" href={RESUME_FILE} download>
             <Download size={16} />
             <span>Resume</span>
