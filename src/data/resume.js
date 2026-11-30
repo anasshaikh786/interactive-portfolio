@@ -52,8 +52,8 @@ export const resumeData = {
     {
       name: "SkillBridge - Knowledge Hub",
       stack: "MERN (React, Node, Express, MongoDB)",
-      link: "github.com/anasshaikh786/skillbridge-knowledge-hub",
-      preview: "https://skillbridge-knowledge-hub.vercel.app/",
+      link: "github.com/anasshaikh786/skillbridge-e-learning-platform",
+      preview: "https://skillbridge-e-learning-platform-8wj.vercel.app/",
       points: [
         "Full-stack e-learning platform handling course purchases, instructor analytics, and payments — built solo end-to-end from auth to deployment.",
         "JWT auth with OTP verification, Razorpay payments, Cloudinary media.",
