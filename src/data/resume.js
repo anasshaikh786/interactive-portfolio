@@ -33,7 +33,7 @@ export const resumeData = {
           ],
         },
         {
-          role: "Package/Application Development Associate",
+          role: "Associate Software Engineer",
           duration: "Sep 2023 - Aug 2026",
           current: false,
           highlights: [
@@ -48,20 +48,20 @@ export const resumeData = {
       ],
     },
   ],
-  projects: [
-    {
-      name: "SkillBridge - Knowledge Hub",
-      stack: "MERN (React, Node, Express, MongoDB)",
-      link: "github.com/anasshaikh786/skillbridge-e-learning-platform",
-      preview: "https://skillbridge-e-learning-platform-8wj.vercel.app/",
-      points: [
-        "Full-stack e-learning platform handling course purchases, instructor analytics, and payments — built solo end-to-end from auth to deployment.",
-        "JWT auth with OTP verification, Razorpay payments, Cloudinary media.",
-        "Mongoose schemas and responsive UI in React, Redux, Tailwind.",
-        "Deployed on Vercel, Render, MongoDB Atlas.",
-      ],
-    },
-  ],
+
+projects: [
+  {
+    name: "SkillBridge - Knowledge Hub",
+    stack: "MERN (React, Node, Express, MongoDB)",
+    link: "github.com/anasshaikh786/skillbridge-e-learning-platform",
+    preview: "https://skillbridge-e-learning-platform-8wj.vercel.app/",
+    points: [
+      "Developed a MERN e-learning platform with JWT authentication, role-based access control, hashed and rate-limited email OTP verification, Razorpay payments with server-side signature verification, and Cloudinary media uploads.",
+      "Built an AI tutor using RAG to retrieve relevant lectures and stream cited answers in real time via Server-Sent Events (SSE), along with AI-generated quizzes and a course recommendation chatbot using the Claude API."
+    ],
+  },
+],
+
   education: [
     {
       degree: "B.Tech. (IT)",
