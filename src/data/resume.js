@@ -9,15 +9,18 @@ export const resumeData = {
   summary:
     "Software Engineer with 3 years at Accenture, promoted from Associate Software Engineer to Data Eng, Management & Governance Analyst. I build production-grade enterprise applications using React.js, Node.js, and Python, with strong expertise in Big Data integration (Cloudera Hive, HDFS, WebHDFS) — including systems built for the banking sector. I own the full stack, from security compliance (LDAP, JWT, RBAC, VAPT) to CI/CD automation, and I enjoy turning messy manual processes into reliable systems that save teams real time.",
   tags: ["Mumbai, India", "3 years experience", "Enterprise Applications", "Full Stack Developer"],
-  skills: {
-    Languages: ["Java", "Python", "JavaScript (ES6+)", "SQL", "HTML5/CSS3"],
-    "Frameworks & Libraries": ["React.js", "Node.js", "Express.js", "Flask", "Mongoose", "Tailwind CSS"],
-    Databases: ["MongoDB", "PostgreSQL", "Oracle"],
-    "Big Data": ["Hadoop", "Cloudera", "Hive", "HDFS", "WebHDFS", "Parquet"],
-    "Cloud & DevOps": ["Linux", "CI/CD", "GitHub Actions", "Apache HTTP Server"],
-    "Architecture & Security": ["REST APIs", "JWT", "LDAP", "RBAC", "VAPT"],
-    "Developer Tools": ["Git", "Postman", "Vercel", "Render"],
-  },
+  
+skills: {
+  Languages: ["Java", "Python", "JavaScript (ES6+)", "SQL", "HTML5/CSS3"],
+  "Frameworks & Libraries": ["React.js", "Node.js", "Express.js", "Flask", "Mongoose", "Tailwind CSS"],
+  "AI / LLM": ["Anthropic Claude API", "RAG", "Prompt Engineering", "LLM Streaming (SSE)"],
+  Databases: ["MongoDB", "PostgreSQL", "Oracle"],
+  "Big Data": ["Hadoop", "Cloudera", "Hive", "HDFS", "WebHDFS", "Parquet"],
+  "Cloud & DevOps": ["Linux", "CI/CD", "GitHub Actions", "Apache HTTP Server"],
+  "Architecture & Security": ["REST APIs", "JWT", "LDAP", "RBAC", "VAPT"],
+  "Developer Tools": ["Git", "Postman", "Vercel", "Render"],
+},
+
   experience: [
     {
       company: "Accenture",
